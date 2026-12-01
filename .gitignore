@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.totalsegmentator/
+*.nii
+*.nii.gz
+outputs/
