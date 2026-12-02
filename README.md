@@ -6,7 +6,7 @@ On one CT scan, a skeleton mask scored **0.833 Dice** while recovering just **40
 
 *A synthetic 3D phantom makes the connectivity failure reproducible. The figure shows projections of the candidate mask and the output of the same component filter used in the study.*
 
-[Read the study and results](docs/study.md) · [Skeleton pipeline](src/bone_segmentation.py) · [Lung pipeline](src/lung_segmentation.py) · [Evaluation metrics](src/metrics.py)
+[Read the study and results](docs/) · [Skeleton pipeline](src/bone_segmentation.py) · [Lung pipeline](src/lung_segmentation.py) · [Evaluation metrics](src/metrics.py)
 
 ## Run the synthetic example
 
