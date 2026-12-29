@@ -31,4 +31,4 @@ The lung pipeline unions five pretrained lobe masks from [TotalSegmentator](http
 
 ## Credits
 
-Roee Tekoah completed this project for Medical Image Processing at the Hebrew University of Jerusalem. Codex assisted with the development environment and initial threshold implementation. Claude Code assisted with the lung implementation, tests, experiments, figures and report preparation. The public illustration uses a newly generated geometric phantom. The reported measurements come from the original coursework.
+Roee Tekoah completed this project for Medical Image Processing at the Hebrew University of Jerusalem. The public illustration uses a newly generated geometric phantom. The reported measurements come from the original coursework.
